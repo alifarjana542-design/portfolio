@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nihal's First Web Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Nihal's Developer Log</h1>
+    <h2>Lesson 1: HTML Basics</h2>
+    <p>
+      Today I learned how <strong>HTML tags</strong> give structure to a
+      webpage. I can also emphasize words using <em>italics</em>.
+    </p>
+    <h2>My Web Development Roadmap</h2>
+    <ol>
+      <li>Master HTML Structure</li>
+      <li>Style pages with CSS</li>
+      <li>Add Interactivity with JavaScript</li>
+    </ol>
+    <h2>Favorite coding Resources</h2>
+    <p>
+      Learn web standard on
+      <a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a>
+      and
+    </p>
+    <img
+      src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400"
+      alt="Laptop showing code on screen"
+    />
+    <header id="main-header">
+      <h1>Nihal's Developer portfolio</h1>
+      <nav class="navbar">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#signup" class="nav-link">Sign Up</a>
+      </nav>
+    </header>
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>Learning full-stack web development from the ground up.</p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Project 1: Personal log</h3>
+            <p>build using semantic <span>HTML5</span>elements.</p>
+            <span class="tag">HTML5</span>
+          </article>
+          <article class="project-card">
+            <h3>Project 2: Styled Portfolio</h3>
+            <p>Styled with CSS box model, Flexbox, and Grid.</p>
+            <span class="tag">CSS</span>
+          </article>
+          <article class="project-card">
+            <h3>Project 3: AI Task Traker</h3>
+            <p>Planed full-stack app with prioritization.</p>
+            <span class="tag">Upcoming</span>
+          </article>
+        </div>
+      </section>
+
+      <footer>
+        <p>&copy; 2026 Nihal. Built from scratch</p>
+      </footer>
+
+      <section id="signup">
+        <h2>Create your Account</h2>
+        <form>
+          <!-- Text input-->
+          <div>
+            <label for="username">Full Name</label><br />
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Enter your name"
+            />
+          </div>
+          <br />
+          <!-- Email input-->
+          <div>
+            <label for="email">Email</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="name@example.com"
+            />
+          </div>
+          <br />
+          <!-- Password input-->
+          <div>
+            <label for="password">Password</label><br />
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="create a password"
+            />
+          </div>
+          <br />
+          <!-- check box-->
+          <div>
+            <input type="checkbox" id="subscribe" name="subscribe" />
+            <label for="subscribe">Receive weekly coding tips</label>
+          </div>
+          <br />
+          <!-- Submit button-->
+          <button type="submit">Sign Up</button>
+          <p id="signup-feedback"></p>
+        </form>
+      </section>
+
+      <section id="js-demo">
+        <h2>Interactive Status</h2>
+        <p id="next-project-text">
+          Click the botton to check your next project.
+        </p>
+        <div style="margin-top: 12px">
+          <button id="filter-all-btn" type="button">All Projects</button>
+          <button id="filter-done-btn" type="button">Completed</button>
+          <button id="filter-progress-btn" type="button"></button>
+        </div>
+        <ul id="dynamic-project-list"></ul>
+        <button id="check-project-btn" type="button">Show Next Project</button>
+      </section>
+    </main>
+    <script src="script.js" defer></script>
+  </body>
+</html>
